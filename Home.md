@@ -97,3 +97,5 @@ Add your user to the docker group.
 ```
 sudo usermod -aG docker ${USER}
 ```
+
+If you are logged , logout to take the changes
