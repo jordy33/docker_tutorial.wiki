@@ -32,3 +32,10 @@ output:
 REPOSITORY          TAG                 IMAGE ID            CREATED             SIZE
 simple              latest              8676da200bb5        40 minutes ago      6B
 ```
+This creates a Docker image that only contains the example.txt file. It's not very useful, but quite small—only 6 bytes. That's because it inherits from the empty container, scratch. It then copies the example.txt file inside the location in the
+/example.txt container.
+
+Let's take a look at the docker build command. The Dockerfile is defined with the -
+f parameter, the tag of the resulting image is defined with --tag , and the
+context parameter is defined as dot (.). The context parameter is the reference to where to look for the files defined in the steps in the Dockerfile.
+The image also has the image ID 8676da200bb5, which is assigned automatically. This is a hash of the contents of the filesystem. 
