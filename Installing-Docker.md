@@ -1,4 +1,5 @@
-### Install Docker Engine on Ubuntu
+### Installing Docker Engine on Ubuntu
+
 Estimated reading time: 11 minutes
 To get started with Docker Engine on Ubuntu, make sure you meet the prerequisites, then install Docker.
 
