@@ -66,3 +66,20 @@ Ouput:
 ```
 Dockerfile.run  Dockerfile.simple  example.txt
 ```
+The file is actually saved in a stopped container. Once the container has finished its run, it remains stopped by Docker until removed. You can see the stopped container with the docker ps -a command. A stopped container is not very interesting, though its filesystem is saved on disk.
+
+We can also execute a shell in the container and interact with it. Remember to add the - it flag to keep the connection properly open, -i to keep stdin open, and -t to create a pseudo Terminal, you can remember it as interactive Terminal:
+
+```
+docker run -it container-run /bin/sh
+```
+
+Output:
+```
+/ # cd opt/
+/opt # ls
+example.txt
+/opt # cat example.txt 
+Hello
+/opt # exit
+```
